@@ -186,6 +186,20 @@ cd 竹韵江南
 + **TextMesh Pro**：高质量文本渲染
 + **Figma Importer**：Figma 资源导入工具
 
+### 字体文件
+项目使用了 **Aa古典刻本宋** 字体来呈现古风界面效果。由于字体文件较大（超过 100MB），未包含在 Git 仓库中。
+
+**下载字体文件**：
+1. 访问字体下载页面：[Aa古典刻本宋字体下载](https://www.fonts.net.cn/font-42754180125.html)
+2. 下载字体文件：`AaGuDianKeBenSong-2.ttf`（约 6.8MB）
+3. 将字体文件导入到 Unity 项目中：`Assets/Font/` 目录下
+4. 在 Unity Editor 中将字体转换为 TextMesh Pro 使用的 SDF 格式
+
+**注意**：
+- 该字体为 Aa字库 出品，属于非商免字体
+- 如需用于商业用途，请与权属方联系并取得书面授权
+- 字体文件版权归原作者所有
+
 ---
 
 ## 🎮 核心脚本说明
